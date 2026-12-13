@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+~$*.xlsx
+*.log
+# Du lieu that (bao cao xuat ra) - khong push len GitHub
+output/
+# Repo nested da dong bo rieng
+DailyReminder/
